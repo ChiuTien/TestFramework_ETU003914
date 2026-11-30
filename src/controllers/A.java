@@ -1,8 +1,12 @@
 package controllers;
 
 import annotation.Controller;
+import annotation.UrlMap;
 
 @Controller
 public class A {
-    // Second contrôleur annoté avec @Controller
+    @UrlMap("/bonjour")
+    public String Test() {
+        return  "Bonjour";
+    }
 }
