@@ -1,4 +1,4 @@
-package controllers;
+package controller;
 
 public class B {
     // Classe sans @Controller (ignorée par le scan)

@@ -6,13 +6,14 @@
 
     <display-name>Test Framework ETU003914</display-name>
 
+    <context-param>
+        <param-name>controller-package</param-name>
+        <param-value>controller</param-value>
+    </context-param>
+
     <servlet>
         <servlet-name>ControllerServlet</servlet-name>
         <servlet-class>controller.ControllerServlet</servlet-class>
-        <init-param>
-            <param-name>controller-package</param-name>
-            <param-value>controllers</param-value>
-        </init-param>
         <load-on-startup>1</load-on-startup>
     </servlet>
 
