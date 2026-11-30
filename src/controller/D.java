@@ -1,4 +1,4 @@
-package controller; // ou le package scanné par MappingListener
+package controller; 
 
 import annotation.Controller;
 import annotation.UrlMap;
@@ -19,5 +19,11 @@ public class D {
     @UrlMap("/page/texte")
     public String afficherTexte() {
         return "Réponse directe en texte brut";
+    }
+
+    @UrlMap ("/page/parametre")
+    public ViewModel afficherParametre() {
+        ViewModel mv = new ViewModel("parametre");
+        return mv;
     }
 }
