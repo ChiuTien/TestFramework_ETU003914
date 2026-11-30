@@ -11,6 +11,17 @@
         <param-value>controller</param-value>
     </context-param>
 
+    <context-param>
+        <param-name>prefixe</param-name>
+        <param-value>WEB-INF/views</param-value>
+    </context-param>
+
+
+    <context-param>
+        <param-name>suffixe</param-name>
+        <param-value>.jsp</param-value>
+    </context-param>
+
     <servlet>
         <servlet-name>ControllerServlet</servlet-name>
         <servlet-class>controller.ControllerServlet</servlet-class>
