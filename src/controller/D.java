@@ -26,4 +26,10 @@ public class D {
         ViewModel mv = new ViewModel("parametre");
         return mv;
     }
+
+    @UrlMap ("/page/upload")
+    public ViewModel upload() {
+        ViewModel mv = new ViewModel("upload");
+        return mv;
+    }
 }

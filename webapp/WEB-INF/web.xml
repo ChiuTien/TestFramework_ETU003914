@@ -16,16 +16,25 @@
         <param-value>WEB-INF/views</param-value>
     </context-param>
 
+    <context-param>
+        <param-name>upload-path</param-name>
+        <param-value>/home/chiu/Downloads/</param-value>
+    </context-param>
 
     <context-param>
         <param-name>suffixe</param-name>
         <param-value>.jsp</param-value>
     </context-param>
 
-    <servlet>
+<servlet>
         <servlet-name>ControllerServlet</servlet-name>
         <servlet-class>controller.ControllerServlet</servlet-class>
         <load-on-startup>1</load-on-startup>
+        <multipart-config>
+            <max-file-size>10485760</max-file-size>
+            <max-request-size>20971520</max-request-size>
+            <file-size-threshold>0</file-size-threshold>
+        </multipart-config>
     </servlet>
 
     <servlet-mapping>
