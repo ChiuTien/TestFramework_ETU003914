@@ -3,11 +3,9 @@ package controller;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
-import java.util.Properties;
 
 import annotation.Controller;
 import annotation.UrlMap;
-import utils.PropertiesLoader;
 import utils.UtilDb;
 
 @Controller
